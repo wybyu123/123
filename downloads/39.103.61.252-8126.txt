@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="http://172.17.0.2/epg/epg.gz"
-#EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV1" tvg-logo="https://live.404003.xyz/LOGO/CCTV1.png" group-title="🕘️正在更新中，刷新获取最新结果",2026-12-12 09:29:35
+#EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV1" tvg-logo="https://live.404003.xyz/LOGO/CCTV1.png" group-title="🕘️更新时间",2026-12-12 09:31:37
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV1" tvg-logo="https://live.404003.xyz/LOGO/CCTV1.png" group-title="央视频道",CCTV1
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
@@ -3562,17 +3562,19 @@ http://node502.cqcqcq.run:4022/rtp/232.0.0.233:9362
 #EXTINF:-1 tvg-id="睛彩青少" tvg-name="睛彩青少" tvg-logo="https://live.404003.xyz/LOGO/睛彩青少.png" group-title="咪咕直播",睛彩青少
 http://111.196.134.194:20000/rtp/239.3.1.127:8001
 #EXTINF:-1 tvg-id="睛彩青少" tvg-name="睛彩青少" tvg-logo="https://live.404003.xyz/LOGO/睛彩青少.png" group-title="咪咕直播",睛彩青少
-http://denghao.net:4022/rtp/239.77.1.22:5146
-#EXTINF:-1 tvg-id="睛彩青少" tvg-name="睛彩青少" tvg-logo="https://live.404003.xyz/LOGO/睛彩青少.png" group-title="咪咕直播",睛彩青少
 http://node502.cqcqcq.run:4022/rtp/232.0.0.234:9364
 #EXTINF:-1 tvg-id="睛彩青少" tvg-name="睛彩青少" tvg-logo="https://live.404003.xyz/LOGO/睛彩青少.png" group-title="咪咕直播",睛彩青少
 http://114.254.36.150:8888/rtp/239.3.1.127:8001
+#EXTINF:-1 tvg-id="睛彩青少" tvg-name="睛彩青少" tvg-logo="https://live.404003.xyz/LOGO/睛彩青少.png" group-title="咪咕直播",睛彩青少
+http://14.145.143.166:14022/rtp/239.77.1.22:5146
+#EXTINF:-1 tvg-id="睛彩青少" tvg-name="睛彩青少" tvg-logo="https://live.404003.xyz/LOGO/睛彩青少.png" group-title="咪咕直播",睛彩青少
+http://denghao.net:4022/rtp/239.77.1.22:5146
 #EXTINF:-1 tvg-id="睛彩广场舞" tvg-name="睛彩广场舞" tvg-logo="https://live.404003.xyz/LOGO/睛彩广场舞.png" group-title="咪咕直播",睛彩广场舞
-http://123.118.63.242:8686/rtp/239.3.1.128:8001
+http://111.196.134.194:20000/rtp/239.3.1.128:8001
 #EXTINF:-1 tvg-id="睛彩广场舞" tvg-name="睛彩广场舞" tvg-logo="https://live.404003.xyz/LOGO/睛彩广场舞.png" group-title="咪咕直播",睛彩广场舞
-http://node502.cqcqcq.run:4022/rtp/232.0.0.100:8684
+http://123.118.53.102:8686/rtp/239.3.1.128:8001
 #EXTINF:-1 tvg-id="睛彩广场舞" tvg-name="睛彩广场舞" tvg-logo="https://live.404003.xyz/LOGO/睛彩广场舞.png" group-title="咪咕直播",睛彩广场舞
-http://14.157.24.38:2345/rtp/239.77.1.23:5146
+http://114.254.36.150:8888/rtp/239.3.1.128:8001
 #EXTINF:-1 tvg-id="CCTV-5" tvg-name="CCTV5" tvg-logo="https://live.404003.xyz/LOGO/CCTV5.png" group-title="体育频道",CCTV5
 http://47.100.209.208:8767/cctv5p.m3u8
 #EXTINF:-1 tvg-id="CCTV-5+" tvg-name="CCTV5+" tvg-logo="https://live.404003.xyz/LOGO/CCTV5+.png" group-title="体育频道",CCTV5+
@@ -3583,12 +3585,16 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdty
 http://home.chyyun.com:33988/rtp/233.18.204.58:5140
 #EXTINF:-1 tvg-id="五星体育" tvg-name="五星体育" tvg-logo="https://live.404003.xyz/LOGO/五星体育.png" group-title="体育频道",五星体育
 http://www.yanyan.ink:9988/rtp/233.18.204.58:5140
+#EXTINF:-1 tvg-id="五星体育" tvg-name="五星体育" tvg-logo="https://live.404003.xyz/LOGO/五星体育.png" group-title="体育频道",五星体育
+http://shenhua.asuscomm.com:8888/rtp/233.18.204.58:5140
 #EXTINF:-1 tvg-id="体育赛事" tvg-name="体育赛事" tvg-logo="https://live.404003.xyz/LOGO/体育赛事.png" group-title="体育频道",体育赛事
 http://183.237.95.108:9901/tsfile/live/1078_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="劲爆体育" tvg-name="劲爆体育" tvg-logo="https://live.404003.xyz/LOGO/劲爆体育.png" group-title="体育频道",劲爆体育
-http://221.7.49.226:50085/tsfile/live/0017_3.m3u8?key=txiptv&playlive=1&authid=0
+http://112.92.129.96:9898/hls/139/index.m3u8
 #EXTINF:-1 tvg-id="劲爆体育" tvg-name="劲爆体育" tvg-logo="https://live.404003.xyz/LOGO/劲爆体育.png" group-title="体育频道",劲爆体育
 http://120.238.94.82:9901/tsfile/live/1086_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="劲爆体育" tvg-name="劲爆体育" tvg-logo="https://live.404003.xyz/LOGO/劲爆体育.png" group-title="体育频道",劲爆体育
+http://221.7.49.226:50085/tsfile/live/0017_3.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="劲爆体育" tvg-name="劲爆体育" tvg-logo="https://live.404003.xyz/LOGO/劲爆体育.png" group-title="体育频道",劲爆体育
 http://120.238.84.45:9901/tsfile/live/1105_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="爱体育" tvg-name="爱体育" tvg-logo="https://live.404003.xyz/LOGO/爱体育.png" group-title="体育频道",爱体育
@@ -3598,9 +3604,9 @@ http://121.10.7.16:4000/rtp/239.77.1.8:5146
 #EXTINF:-1 tvg-id="辽宁体育" tvg-name="辽宁体育" tvg-logo="https://live.404003.xyz/LOGO/辽宁体育.png" group-title="体育频道",辽宁体育
 http://fb4wd00001.f3322.net:1111/rtp/232.0.0.164:1234
 #EXTINF:-1 tvg-id="天津体育" tvg-name="天津体育" tvg-logo="https://live.404003.xyz/LOGO/天津体育.png" group-title="体育频道",天津体育
-http://8.138.214.88:1905/proxy/tianjin-sports.m3u8
-#EXTINF:-1 tvg-id="天津体育" tvg-name="天津体育" tvg-logo="https://live.404003.xyz/LOGO/天津体育.png" group-title="体育频道",天津体育
 http://8.138.214.88:1905/from-the-web/from-the-web.m3u/proxy/tianjin-sports.m3u8
+#EXTINF:-1 tvg-id="天津体育" tvg-name="天津体育" tvg-logo="https://live.404003.xyz/LOGO/天津体育.png" group-title="体育频道",天津体育
+http://8.138.214.88:1905/proxy/tianjin-sports.m3u8
 #EXTINF:-1 tvg-id="天津体育" tvg-name="天津体育" tvg-logo="https://live.404003.xyz/LOGO/天津体育.png" group-title="体育频道",天津体育
 http://60.30.67.45:8834/udp/225.1.1.122:5002
 #EXTINF:-1 tvg-id="吉林篮球" tvg-name="吉林篮球" tvg-logo="https://live.404003.xyz/LOGO/吉林篮球.png" group-title="体育频道",吉林篮球
@@ -3608,55 +3614,53 @@ http://36.49.50.4:8800/rtp/239.37.0.212:5540
 #EXTINF:-1 tvg-id="睛彩篮球" tvg-name="睛彩篮球" tvg-logo="https://live.404003.xyz/LOGO/睛彩篮球.png" group-title="体育频道",睛彩篮球
 http://47.100.209.208:8100/TVOD/3000000020000011529.m3u8?token=8520
 #EXTINF:-1 tvg-id="睛彩羽毛球" tvg-name="睛彩羽毛球" tvg-logo="https://live.404003.xyz/LOGO/睛彩羽毛球.png" group-title="体育频道",睛彩羽毛球
-http://123.118.63.242:8686/rtp/239.3.1.127:8001
+http://123.118.53.102:8686/rtp/239.3.1.127:8001
 #EXTINF:-1 tvg-id="睛彩广场舞" tvg-name="睛彩广场舞" tvg-logo="https://live.404003.xyz/LOGO/睛彩广场舞.png" group-title="体育频道",睛彩广场舞
 http://47.100.209.208:8100/TVOD/3000000020000011523.m3u8?token=8520
 #EXTINF:-1 tvg-id="风云足球" tvg-name="风云足球" tvg-logo="https://live.404003.xyz/LOGO/风云足球.png" group-title="体育频道",风云足球
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fyzq
 #EXTINF:-1 tvg-id="魅力足球" tvg-name="魅力足球" tvg-logo="https://live.404003.xyz/LOGO/魅力足球.png" group-title="体育频道",魅力足球
-http://171.8.138.91:8800/rtp/239.16.20.113:11130
-#EXTINF:-1 tvg-id="天元围棋" tvg-name="天元围棋" tvg-logo="https://live.404003.xyz/LOGO/天元围棋.png" group-title="体育频道",天元围棋
-http://60.4.28.14:8077/rtp/239.253.93.211:6389
-#EXTINF:-1 tvg-id="天元围棋" tvg-name="天元围棋" tvg-logo="https://live.404003.xyz/LOGO/天元围棋.png" group-title="体育频道",天元围棋
-http://duanht.top:4000/rtp/239.49.1.79:8000
+http://1.192.242.60:8188/rtp/239.16.20.113:11130
 #EXTINF:-1 tvg-id="天元围棋" tvg-name="天元围棋" tvg-logo="https://live.404003.xyz/LOGO/天元围棋.png" group-title="体育频道",天元围棋
 http://www.duanht.top:4000/rtp/239.49.1.79:8000
 #EXTINF:-1 tvg-id="天元围棋" tvg-name="天元围棋" tvg-logo="https://live.404003.xyz/LOGO/天元围棋.png" group-title="体育频道",天元围棋
-http://121.10.7.16:4000/rtp/239.253.43.98:5146
+http://duanht.top:4000/rtp/239.49.1.79:8000
+#EXTINF:-1 tvg-id="天元围棋" tvg-name="天元围棋" tvg-logo="https://live.404003.xyz/LOGO/天元围棋.png" group-title="体育频道",天元围棋
+http://14.145.143.166:14022/rtp/239.253.43.98:5146
 #EXTINF:-1 tvg-id="天元围棋" tvg-name="天元围棋" tvg-logo="https://live.404003.xyz/LOGO/天元围棋.png" group-title="体育频道",天元围棋
 http://denghao.net:4022/rtp/239.253.43.98:5146
 #EXTINF:-1 tvg-id="天元围棋" tvg-name="天元围棋" tvg-logo="https://live.404003.xyz/LOGO/天元围棋.png" group-title="体育频道",天元围棋
+http://121.10.7.16:4000/rtp/239.253.43.98:5146
+#EXTINF:-1 tvg-id="天元围棋" tvg-name="天元围棋" tvg-logo="https://live.404003.xyz/LOGO/天元围棋.png" group-title="体育频道",天元围棋
 http://www.yahao.host:4022/udp/239.253.43.98:5146
 #EXTINF:-1 tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="https://live.404003.xyz/LOGO/快乐垂钓.png" group-title="体育频道",快乐垂钓
-http://shenhua.asuscomm.com:8888/rtp/233.18.204.42:5140
+http://125.123.141.122:44022/rtp/233.50.201.109:5140
 #EXTINF:-1 tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="https://live.404003.xyz/LOGO/快乐垂钓.png" group-title="体育频道",快乐垂钓
 http://node502.cqcqcq.run:4022/rtp/232.0.0.214:9246
-#EXTINF:-1 tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="https://live.404003.xyz/LOGO/快乐垂钓.png" group-title="体育频道",快乐垂钓
-http://39.77.159.206:4002/rtp/239.253.254.144:8000
 #EXTINF:-1 tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="https://live.404003.xyz/LOGO/快乐垂钓.png" group-title="体育频道",快乐垂钓
 http://121.10.7.16:4000/rtp/239.77.0.145:5146
 #EXTINF:-1 tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="https://live.404003.xyz/LOGO/快乐垂钓.png" group-title="体育频道",快乐垂钓
 http://124.112.189.42:4022/rtp/238.1.79.31:4360
 #EXTINF:-1 tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="https://live.404003.xyz/LOGO/快乐垂钓.png" group-title="体育频道",快乐垂钓
+http://1.192.242.60:8188/rtp/239.16.20.67:10670
+#EXTINF:-1 tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="https://live.404003.xyz/LOGO/快乐垂钓.png" group-title="体育频道",快乐垂钓
 http://111.196.134.194:20000/rtp/239.3.1.164:8001
 #EXTINF:-1 tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="https://live.404003.xyz/LOGO/快乐垂钓.png" group-title="体育频道",快乐垂钓
-http://171.8.138.91:8800/rtp/239.16.20.67:10670
-#EXTINF:-1 tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="https://live.404003.xyz/LOGO/快乐垂钓.png" group-title="体育频道",快乐垂钓
-http://1.192.242.60:8188/rtp/239.16.20.67:10670
+http://183.164.236.192:8888/rtp/238.1.79.31:4360
 #EXTINF:-1 tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="https://live.404003.xyz/LOGO/快乐垂钓.png" group-title="体育频道",快乐垂钓
 http://114.254.36.150:8888/rtp/239.3.1.164:8001
 #EXTINF:-1 tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="https://live.404003.xyz/LOGO/快乐垂钓.png" group-title="体育频道",快乐垂钓
-http://duanht.top:4000/rtp/239.49.0.114:8000
-#EXTINF:-1 tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="https://live.404003.xyz/LOGO/快乐垂钓.png" group-title="体育频道",快乐垂钓
-http://www.yahao.host:4022/udp/239.77.0.145:5146
+http://shenhua.asuscomm.com:8888/rtp/233.18.204.42:5140
 #EXTINF:-1 tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="https://live.404003.xyz/LOGO/快乐垂钓.png" group-title="体育频道",快乐垂钓
 http://www.duanht.top:4000/rtp/239.49.0.114:8000
 #EXTINF:-1 tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="https://live.404003.xyz/LOGO/快乐垂钓.png" group-title="体育频道",快乐垂钓
+http://14.145.143.166:14022/rtp/239.77.0.145:5146
+#EXTINF:-1 tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="https://live.404003.xyz/LOGO/快乐垂钓.png" group-title="体育频道",快乐垂钓
+http://duanht.top:4000/rtp/239.49.0.114:8000
+#EXTINF:-1 tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="https://live.404003.xyz/LOGO/快乐垂钓.png" group-title="体育频道",快乐垂钓
 http://106.59.3.189:55555/rtp/239.200.200.103:8400
 #EXTINF:-1 tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="https://live.404003.xyz/LOGO/快乐垂钓.png" group-title="体育频道",快乐垂钓
-http://125.123.141.122:44022/rtp/233.50.201.109:5140
-#EXTINF:-1 tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="https://live.404003.xyz/LOGO/快乐垂钓.png" group-title="体育频道",快乐垂钓
-http://60.4.28.14:8077/rtp/239.253.93.213:6391
+http://www.yahao.host:4022/udp/239.77.0.145:5146
 #EXTINF:-1 tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="https://live.404003.xyz/LOGO/快乐垂钓.png" group-title="体育频道",快乐垂钓
 http://14.157.24.38:2345/rtp/239.77.0.145:5146
 #EXTINF:-1 tvg-id="JJ斗地主" tvg-name="JJ斗地主" tvg-logo="https://live.404003.xyz/LOGO/JJ斗地主.png" group-title="体育频道",JJ斗地主
