@@ -78,6 +78,15 @@
       "logo": "https://gongdian.top/tv/taibiao/{name}.png",
       "playerType": 2,
       "timeout": 10,
+      "name": "源_1216k01",
+      "url": "https://raw.githubusercontent.com/wybyu123/123/refs/heads/main/special_files/1216k01.txt"
+    },
+    {
+      "type": 0,
+      "epg": "http://epg.52sw.top:668/?ch={name}&date={date}",
+      "logo": "https://gongdian.top/tv/taibiao/{name}.png",
+      "playerType": 2,
+      "timeout": 10,
       "name": "源_1216h09",
       "url": "https://raw.githubusercontent.com/wybyu123/123/refs/heads/main/special_files/1216h09.m3u"
     },
@@ -89,33 +98,6 @@
       "timeout": 10,
       "name": "源_1216h10",
       "url": "https://raw.githubusercontent.com/wybyu123/123/refs/heads/main/special_files/1216h10.m3u"
-    },
-    {
-      "type": 0,
-      "epg": "http://epg.52sw.top:668/?ch={name}&date={date}",
-      "logo": "https://gongdian.top/tv/taibiao/{name}.png",
-      "playerType": 2,
-      "timeout": 10,
-      "name": "源_1216k01",
-      "url": "https://raw.githubusercontent.com/wybyu123/123/refs/heads/main/special_files/1216k01.txt"
-    },
-    {
-      "type": 0,
-      "epg": "http://epg.52sw.top:668/?ch={name}&date={date}",
-      "logo": "https://gongdian.top/tv/taibiao/{name}.png",
-      "playerType": 2,
-      "timeout": 10,
-      "name": "源_1216h11",
-      "url": "https://raw.githubusercontent.com/wybyu123/123/refs/heads/main/special_files/1216h11.m3u"
-    },
-    {
-      "type": 0,
-      "epg": "http://epg.52sw.top:668/?ch={name}&date={date}",
-      "logo": "https://gongdian.top/tv/taibiao/{name}.png",
-      "playerType": 2,
-      "timeout": 10,
-      "name": "源_1216h12",
-      "url": "https://raw.githubusercontent.com/wybyu123/123/refs/heads/main/special_files/1216h12.m3u"
     },
     {
       "type": 0,
@@ -143,6 +125,24 @@
       "timeout": 10,
       "name": "源_1216k04",
       "url": "https://raw.githubusercontent.com/wybyu123/123/refs/heads/main/special_files/1216k04.txt"
+    },
+    {
+      "type": 0,
+      "epg": "http://epg.52sw.top:668/?ch={name}&date={date}",
+      "logo": "https://gongdian.top/tv/taibiao/{name}.png",
+      "playerType": 2,
+      "timeout": 10,
+      "name": "源_1216h11",
+      "url": "https://raw.githubusercontent.com/wybyu123/123/refs/heads/main/special_files/1216h11.m3u"
+    },
+    {
+      "type": 0,
+      "epg": "http://epg.52sw.top:668/?ch={name}&date={date}",
+      "logo": "https://gongdian.top/tv/taibiao/{name}.png",
+      "playerType": 2,
+      "timeout": 10,
+      "name": "源_1216h12",
+      "url": "https://raw.githubusercontent.com/wybyu123/123/refs/heads/main/special_files/1216h12.m3u"
     },
     {
       "type": 0,
@@ -213,24 +213,6 @@
       "logo": "https://gongdian.top/tv/taibiao/{name}.png",
       "playerType": 2,
       "timeout": 10,
-      "name": "源_1216h20",
-      "url": "https://raw.githubusercontent.com/wybyu123/123/refs/heads/main/special_files/1216h20.m3u"
-    },
-    {
-      "type": 0,
-      "epg": "http://epg.52sw.top:668/?ch={name}&date={date}",
-      "logo": "https://gongdian.top/tv/taibiao/{name}.png",
-      "playerType": 2,
-      "timeout": 10,
-      "name": "源_1216h21",
-      "url": "https://raw.githubusercontent.com/wybyu123/123/refs/heads/main/special_files/1216h21.m3u"
-    },
-    {
-      "type": 0,
-      "epg": "http://epg.52sw.top:668/?ch={name}&date={date}",
-      "logo": "https://gongdian.top/tv/taibiao/{name}.png",
-      "playerType": 2,
-      "timeout": 10,
       "name": "源_1216k05",
       "url": "https://raw.githubusercontent.com/wybyu123/123/refs/heads/main/special_files/1216k05.txt"
     },
@@ -240,8 +222,8 @@
       "logo": "https://gongdian.top/tv/taibiao/{name}.png",
       "playerType": 2,
       "timeout": 10,
-      "name": "源_1216h22",
-      "url": "https://raw.githubusercontent.com/wybyu123/123/refs/heads/main/special_files/1216h22.m3u"
+      "name": "源_1216h20",
+      "url": "https://raw.githubusercontent.com/wybyu123/123/refs/heads/main/special_files/1216h20.m3u"
     },
     {
       "type": 0,
@@ -260,6 +242,24 @@
       "timeout": 10,
       "name": "源_1216k07",
       "url": "https://raw.githubusercontent.com/wybyu123/123/refs/heads/main/special_files/1216k07.txt"
+    },
+    {
+      "type": 0,
+      "epg": "http://epg.52sw.top:668/?ch={name}&date={date}",
+      "logo": "https://gongdian.top/tv/taibiao/{name}.png",
+      "playerType": 2,
+      "timeout": 10,
+      "name": "源_1216h21",
+      "url": "https://raw.githubusercontent.com/wybyu123/123/refs/heads/main/special_files/1216h21.m3u"
+    },
+    {
+      "type": 0,
+      "epg": "http://epg.52sw.top:668/?ch={name}&date={date}",
+      "logo": "https://gongdian.top/tv/taibiao/{name}.png",
+      "playerType": 2,
+      "timeout": 10,
+      "name": "源_1216h22",
+      "url": "https://raw.githubusercontent.com/wybyu123/123/refs/heads/main/special_files/1216h22.m3u"
     },
     {
       "type": 0,
@@ -375,6 +375,15 @@
       "logo": "https://gongdian.top/tv/taibiao/{name}.png",
       "playerType": 2,
       "timeout": 10,
+      "name": "源_1216k08",
+      "url": "https://raw.githubusercontent.com/wybyu123/123/refs/heads/main/special_files/1216k08.txt"
+    },
+    {
+      "type": 0,
+      "epg": "http://epg.52sw.top:668/?ch={name}&date={date}",
+      "logo": "https://gongdian.top/tv/taibiao/{name}.png",
+      "playerType": 2,
+      "timeout": 10,
       "name": "源_1216h35",
       "url": "https://raw.githubusercontent.com/wybyu123/123/refs/heads/main/special_files/1216h35.m3u"
     },
@@ -386,33 +395,6 @@
       "timeout": 10,
       "name": "源_1216h36",
       "url": "https://raw.githubusercontent.com/wybyu123/123/refs/heads/main/special_files/1216h36.m3u"
-    },
-    {
-      "type": 0,
-      "epg": "http://epg.52sw.top:668/?ch={name}&date={date}",
-      "logo": "https://gongdian.top/tv/taibiao/{name}.png",
-      "playerType": 2,
-      "timeout": 10,
-      "name": "源_1216k08",
-      "url": "https://raw.githubusercontent.com/wybyu123/123/refs/heads/main/special_files/1216k08.txt"
-    },
-    {
-      "type": 0,
-      "epg": "http://epg.52sw.top:668/?ch={name}&date={date}",
-      "logo": "https://gongdian.top/tv/taibiao/{name}.png",
-      "playerType": 2,
-      "timeout": 10,
-      "name": "源_1216h37",
-      "url": "https://raw.githubusercontent.com/wybyu123/123/refs/heads/main/special_files/1216h37.m3u"
-    },
-    {
-      "type": 0,
-      "epg": "http://epg.52sw.top:668/?ch={name}&date={date}",
-      "logo": "https://gongdian.top/tv/taibiao/{name}.png",
-      "playerType": 2,
-      "timeout": 10,
-      "name": "源_1216h38",
-      "url": "https://raw.githubusercontent.com/wybyu123/123/refs/heads/main/special_files/1216h38.m3u"
     }
   ]
 }
